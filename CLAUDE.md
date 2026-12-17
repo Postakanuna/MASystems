@@ -6,6 +6,8 @@
 
 ## Behavioral Rules (Always Enforced)
 
+- **Agent work:** Verify assumptions; use the simplest focused change; set and run acceptance checks; disclose gaps; get approval for unapproved high-risk actions.
+- Follow the Agent Work Standard in `AGENTS.md` alongside these Claude-specific rules.
 - Do what has been asked; nothing more, nothing less
 - NEVER create files unless they're absolutely necessary for achieving your goal
 - ALWAYS prefer editing an existing file to creating a new one
